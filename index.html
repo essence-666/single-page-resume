@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Resume</title>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+  <!-- Animated background -->
+  <div class="bg-grid"></div>
+  <div class="bg-glow bg-glow--1"></div>
+  <div class="bg-glow bg-glow--2"></div>
+  <div class="bg-glow bg-glow--3"></div>
+
+  <!-- Navigation -->
+  <nav class="nav" id="nav">
+    <div class="nav__logo">
+      <span class="nav__logo-bracket">{</span> alohadance <span class="nav__logo-bracket">}</span>
+    </div>
+    <div class="nav__links">
+      <a href="#about" class="nav__link">About</a>
+      <a href="#experience" class="nav__link">Experience</a>
+      <a href="#education" class="nav__link">Education</a>
+      <a href="#skills" class="nav__link">Skills</a>
+      <a href="#contact" class="nav__link">Contact</a>
+    </div>
+    <button class="nav__burger" id="burger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#about" class="mobile-menu__link">About</a>
+    <a href="#experience" class="mobile-menu__link">Experience</a>
+    <a href="#education" class="mobile-menu__link">Education</a>
+    <a href="#skills" class="mobile-menu__link">Skills</a>
+    <a href="#contact" class="mobile-menu__link">Contact</a>
+  </div>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="about">
+      <div class="hero__content">
+        <div class="hero__greeting">
+          <span class="hero__line"></span>
+          <span class="hero__greeting-text">Hello, I'm</span>
+        </div>
+        <h1 class="hero__name" data-reveal>
+          <span class="hero__name-line">Site Reliability</span>
+          <span class="hero__name-line hero__name-line--accent">Engineer</span>
+        </h1>
+        <p class="hero__description" data-reveal>
+          SRE at <strong>T-Bank</strong> &middot; DevOps at <strong>Playsdev</strong> &middot; CS Student at <strong>Innopolis University</strong>
+        </p>
+        <p class="hero__sub" data-reveal>
+          Building resilient infrastructure, automating everything, and keeping systems alive at scale.
+        </p>
+        <div class="hero__actions" data-reveal>
+          <a href="#contact" class="btn btn--primary">
+            <span>Get in Touch</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </a>
+          <a href="#experience" class="btn btn--ghost">
+            <span>View Experience</span>
+          </a>
+        </div>
+      </div>
+      <div class="hero__visual">
+        <div class="terminal">
+          <div class="terminal__header">
+            <div class="terminal__dots">
+              <span class="terminal__dot terminal__dot--red"></span>
+              <span class="terminal__dot terminal__dot--yellow"></span>
+              <span class="terminal__dot terminal__dot--green"></span>
+            </div>
+            <span class="terminal__title">~/.profile</span>
+          </div>
+          <div class="terminal__body">
+            <div class="terminal__line" data-delay="0">
+              <span class="terminal__prompt">$</span>
+              <span class="terminal__cmd">whoami</span>
+            </div>
+            <div class="terminal__line terminal__line--output" data-delay="400">
+              SRE & DevOps Engineer
+            </div>
+            <div class="terminal__line" data-delay="800">
+              <span class="terminal__prompt">$</span>
+              <span class="terminal__cmd">cat /etc/status</span>
+            </div>
+            <div class="terminal__line terminal__line--output" data-delay="1200">
+              <span class="terminal__success">OPERATIONAL</span> &mdash; All systems green
+            </div>
+            <div class="terminal__line" data-delay="1600">
+              <span class="terminal__prompt">$</span>
+              <span class="terminal__cmd">uptime -p</span>
+            </div>
+            <div class="terminal__line terminal__line--output" data-delay="2000">
+              up 1 year at T-Bank, 2+ years at Playsdev
+            </div>
+            <div class="terminal__line" data-delay="2400">
+              <span class="terminal__prompt">$</span>
+              <span class="terminal__cmd terminal__cmd--typing">kubectl get pods --all-namespaces<span class="terminal__cursor">_</span></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="section" id="experience">
+      <div class="section__header" data-reveal>
+        <span class="section__number">01</span>
+        <h2 class="section__title">Experience</h2>
+        <div class="section__line"></div>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline__item" data-reveal>
+          <div class="timeline__marker">
+            <div class="timeline__dot"></div>
+            <div class="timeline__line-v"></div>
+          </div>
+          <div class="timeline__card">
+            <div class="timeline__header">
+              <div>
+                <h3 class="timeline__role">Site Reliability Engineer</h3>
+                <div class="timeline__company">T-Bank</div>
+              </div>
+              <span class="timeline__date">2025 &mdash; Present</span>
+            </div>
+            <ul class="timeline__list">
+              <li>Ensuring high availability and reliability of critical banking infrastructure</li>
+              <li>Incident management, monitoring, and on-call rotation</li>
+              <li>Designing and implementing SLOs/SLIs for core services</li>
+              <li>Capacity planning and performance optimization at scale</li>
+              <li>Automating toil reduction and operational workflows</li>
+            </ul>
+            <div class="timeline__tags">
+              <span class="tag">Kubernetes</span>
+              <span class="tag">Prometheus</span>
+              <span class="tag">Grafana</span>
+              <span class="tag">Terraform</span>
+              <span class="tag">Go</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline__item" data-reveal>
+          <div class="timeline__marker">
+            <div class="timeline__dot"></div>
+            <div class="timeline__line-v"></div>
+          </div>
+          <div class="timeline__card">
+            <div class="timeline__header">
+              <div>
+                <h3 class="timeline__role">DevOps Engineer</h3>
+                <div class="timeline__company">Playsdev</div>
+              </div>
+              <span class="timeline__date">2024 &mdash; Present</span>
+            </div>
+            <ul class="timeline__list">
+              <li>Building and maintaining CI/CD pipelines for development teams</li>
+              <li>Infrastructure as Code with Terraform and Ansible</li>
+              <li>Container orchestration and microservices deployment</li>
+              <li>Cloud infrastructure management and optimization</li>
+            </ul>
+            <div class="timeline__tags">
+              <span class="tag">Docker</span>
+              <span class="tag">CI/CD</span>
+              <span class="tag">Ansible</span>
+              <span class="tag">Linux</span>
+              <span class="tag">GitLab</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="section" id="education">
+      <div class="section__header" data-reveal>
+        <span class="section__number">02</span>
+        <h2 class="section__title">Education</h2>
+        <div class="section__line"></div>
+      </div>
+
+      <div class="edu-card" data-reveal>
+        <div class="edu-card__icon">
+          <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 1.1 2.7 3 6 3s6-1.9 6-3v-5"/></svg>
+        </div>
+        <div class="edu-card__content">
+          <h3 class="edu-card__title">Innopolis University</h3>
+          <p class="edu-card__degree">Bachelor of Computer Science</p>
+          <span class="edu-card__date">2023 &mdash; 2027</span>
+          <p class="edu-card__desc">
+            Studying at one of Russia's top technology universities, with focus on
+            software engineering, distributed systems, and computer science fundamentals.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section" id="skills">
+      <div class="section__header" data-reveal>
+        <span class="section__number">03</span>
+        <h2 class="section__title">Skills</h2>
+        <div class="section__line"></div>
+      </div>
+
+      <div class="skills-grid">
+        <div class="skill-card" data-reveal>
+          <div class="skill-card__icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8"/><path d="M12 17v4"/></svg>
+          </div>
+          <h3 class="skill-card__title">Infrastructure</h3>
+          <div class="skill-card__items">
+            <span>Kubernetes</span>
+            <span>Docker</span>
+            <span>Terraform</span>
+            <span>Ansible</span>
+            <span>Helm</span>
+            <span>Linux</span>
+          </div>
+        </div>
+
+        <div class="skill-card" data-reveal>
+          <div class="skill-card__icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20v-6M6 20V10M18 20V4"/></svg>
+          </div>
+          <h3 class="skill-card__title">Observability</h3>
+          <div class="skill-card__items">
+            <span>Prometheus</span>
+            <span>Grafana</span>
+            <span>ELK Stack</span>
+            <span>Alertmanager</span>
+            <span>Jaeger</span>
+            <span>VictoriaMetrics</span>
+          </div>
+        </div>
+
+        <div class="skill-card" data-reveal>
+          <div class="skill-card__icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+          </div>
+          <h3 class="skill-card__title">CI/CD & Automation</h3>
+          <div class="skill-card__items">
+            <span>GitLab CI</span>
+            <span>GitHub Actions</span>
+            <span>Jenkins</span>
+            <span>ArgoCD</span>
+            <span>FluxCD</span>
+          </div>
+        </div>
+
+        <div class="skill-card" data-reveal>
+          <div class="skill-card__icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+          </div>
+          <h3 class="skill-card__title">Languages & Tools</h3>
+          <div class="skill-card__items">
+            <span>Python</span>
+            <span>Go</span>
+            <span>Bash</span>
+            <span>SQL</span>
+            <span>Git</span>
+            <span>Nginx</span>
+          </div>
+        </div>
+
+        <div class="skill-card" data-reveal>
+          <div class="skill-card__icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <h3 class="skill-card__title">SRE Practices</h3>
+          <div class="skill-card__items">
+            <span>Incident Management</span>
+            <span>SLO/SLI/SLA</span>
+            <span>Capacity Planning</span>
+            <span>Chaos Engineering</span>
+            <span>Post-mortems</span>
+          </div>
+        </div>
+
+        <div class="skill-card" data-reveal>
+          <div class="skill-card__icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 20h20"/><path d="M5 20V8l7-5 7 5v12"/><path d="M9 20v-4h6v4"/></svg>
+          </div>
+          <h3 class="skill-card__title">Cloud & Networking</h3>
+          <div class="skill-card__items">
+            <span>AWS</span>
+            <span>GCP</span>
+            <span>Yandex Cloud</span>
+            <span>DNS</span>
+            <span>Load Balancing</span>
+            <span>VPN</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section section--contact" id="contact">
+      <div class="section__header" data-reveal>
+        <span class="section__number">04</span>
+        <h2 class="section__title">Contact</h2>
+        <div class="section__line"></div>
+      </div>
+
+      <div class="contact" data-reveal>
+        <p class="contact__text">
+          Interested in working together or just want to say hi?<br />
+          Feel free to reach out.
+        </p>
+        <div class="contact__links">
+          <a href="https://github.com/alohadance" class="contact__link" target="_blank" rel="noopener">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+            <span>GitHub</span>
+          </a>
+          <a href="https://t.me/alohadance" class="contact__link" target="_blank" rel="noopener">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.479.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
+            <span>Telegram</span>
+          </a>
+          <a href="mailto:hello@example.com" class="contact__link">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+            <span>Email</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer__content">
+      <span>Built with precision</span>
+      <span class="footer__sep">&middot;</span>
+      <span>&copy; 2025</span>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
